@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store manager – Bonolo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="wrap page">
+  <div class="page-title"><h1>Store manager</h1><span class="manager-badge">Admin</span></div>
+  <div class="dash">
+    <nav class="side-nav">
+      <button data-tab="overview" class="active">📊 Overview</button>
+      <button data-tab="vendors">🏪 Sellers</button>
+      <button data-tab="users">👥 Users</button>
+      <button data-tab="products">📦 Products</button>
+      <button data-tab="orders">🧾 Orders</button>
+      <button data-tab="categories">🗂️ Categories</button>
+    </nav>
+    <section id="tab"></section>
+  </div>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <!-- Supabase client library (talks to the remote database) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

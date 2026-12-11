@@ -1,0 +1,6 @@
+{
+  "name": "Bonolo – Online Marketplace",
+  "description": "A multi-vendor online store for buyers, sellers, and a store manager powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

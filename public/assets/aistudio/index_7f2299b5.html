@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bonolo – Shop online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="wrap">
+  <section class="hero" id="hero">
+    <div>
+      <h1>Everything you need, from sellers you can trust.</h1>
+      <p>Electronics, fashion, home goods and more – delivered across South Africa.</p>
+      <a href="#products" class="btn btn-primary">Start shopping</a>
+      <a href="login.html?mode=register&role=vendor" class="btn btn-outline" style="margin-left:8px">Sell with us</a>
+    </div>
+    <div class="hero-art">🛍️</div>
+  </section>
+  <div class="cat-tiles" id="cat-tiles"></div>
+  <section id="products">
+    <div class="toolbar">
+      <h2 id="list-title">All products</h2>
+      <select id="sort">
+        <option value="new">Newest</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="deals">Best deals</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div style="text-align:center;margin-top:20px"><button class="btn btn-outline hidden" id="more">Load more</button></div>
+  </section>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <!-- Supabase client library (talks to the remote database) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

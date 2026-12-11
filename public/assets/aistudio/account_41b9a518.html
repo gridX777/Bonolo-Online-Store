@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account – Bonolo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="wrap page">
+  <div class="page-title"><h1>My account</h1></div>
+  <div class="cart-layout">
+    <div class="panel"><h2>My orders</h2><div id="orders"><p class="muted">Loading…</p></div></div>
+    <div class="panel"><h2>Profile</h2>
+      <form id="profile-form">
+        <label>Full name<input name="full_name" required></label>
+        <label>Phone<input name="phone"></label>
+        <label>Email<input name="email" disabled></label>
+        <button class="btn btn-dark btn-block">Save profile</button>
+      </form>
+    </div>
+  </div>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <!-- Supabase client library (talks to the remote database) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>
