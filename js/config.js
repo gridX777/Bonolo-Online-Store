@@ -9,7 +9,7 @@
 //  NEVER put the "service_role" key in this file.
 // =====================================================================
 window.STORE_CONFIG = {
-  SUPABASE_URL: "https://YOUR-PROJECT-ID.supabase.co",
+  SUPABASE_URL: "https://nkwlzoyroqzbiqasexyj.supabase.co/rest/v1/",
   SUPABASE_ANON_KEY: "YOUR-ANON-PUBLIC-KEY",
 
   STORE_NAME: "Bonolo",
