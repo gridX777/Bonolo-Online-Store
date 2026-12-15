@@ -2,7 +2,7 @@
 //  SHARED CODE – loaded on every page (after config.js and supabase-js)
 // =====================================================================
 const CFG = window.STORE_CONFIG;
-const CONFIGURED = !CFG.SUPABASE_URL.includes("YOUR-PROJECT-ID");
+const CONFIGURED = !CFG.SUPABASE_URL.includes("YOUR-PROJECT-ID") && !CFG.SUPABASE_ANON_KEY.includes("YOUR-ANON");
 
 // The single connection to the remote database
 const db = CONFIGURED ? supabase.createClient(CFG.SUPABASE_URL, CFG.SUPABASE_ANON_KEY) : null;

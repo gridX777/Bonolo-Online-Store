@@ -7,9 +7,12 @@
 //  The anon key is SAFE to publish on GitHub – the Row Level Security
 //  rules in database/schema.sql decide what each user may read or change.
 //  NEVER put the "service_role" key in this file.
+//
+//  On Netlify the key is filled in automatically at build time from the
+//  SUPABASE_ANON_KEY environment variable, so it can stay as a placeholder here.
 // =====================================================================
 window.STORE_CONFIG = {
-  SUPABASE_URL: "https://nkwlzoyroqzbiqasexyj.supabase.co/rest/v1/",
+  SUPABASE_URL: "https://nkwlzoyroqzbiqasexyj.supabase.co",
   SUPABASE_ANON_KEY: "YOUR-ANON-PUBLIC-KEY",
 
   STORE_NAME: "Bonolo",

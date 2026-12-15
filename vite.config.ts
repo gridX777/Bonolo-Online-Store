@@ -30,6 +30,20 @@ export default defineConfig(() => {
               fs.cpSync(srcFolder, destFolder, {recursive: true, force: true});
             }
           }
+          // Fill in the Supabase connection from environment variables (e.g. on Netlify)
+          const configFile = path.resolve(distDir, 'js/config.js');
+          if (fs.existsSync(configFile)) {
+            let cfg = fs.readFileSync(configFile, 'utf8');
+            const anonKey = process.env.SUPABASE_ANON_KEY?.trim();
+            const url = process.env.SUPABASE_URL?.trim().replace(/\/rest\/v1\/?$/, '').replace(/\/+$/, '');
+            if (anonKey) {
+              cfg = cfg.replace(/SUPABASE_ANON_KEY:\s*"[^"]*"/, `SUPABASE_ANON_KEY: ${JSON.stringify(anonKey)}`);
+            }
+            if (url) {
+              cfg = cfg.replace(/SUPABASE_URL:\s*"[^"]*"/, `SUPABASE_URL: ${JSON.stringify(url)}`);
+            }
+            fs.writeFileSync(configFile, cfg);
+          }
           const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(srcAssets)) {
