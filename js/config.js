@@ -9,8 +9,8 @@
 //  NEVER put the "service_role" key in this file.
 // =====================================================================
 window.STORE_CONFIG = {
-  SUPABASE_URL: "https://abcdxyz.supabase.co",
-SUPABASE_ANON_KEY: "eyJhbGciOi...",
+  SUPABASE_URL: "https://nkwlzoyroqzbiqasexyj.supabase.co",
+SUPABASE_ANON_KEY: "sb_publishable_-5X4SwfytinnakABfEfzMg_m4g_xqBR",
 
   STORE_NAME: "Bonolo",
   CURRENCY: "R",          // South African Rand
