@@ -63,17 +63,6 @@ export default defineConfig(({mode}) => {
             }
           }
           fs.writeFileSync(path.resolve(distDir, 'js/config.js'), buildStoreConfig(env));
-          // Inject the public Supabase URL + anon key from Vercel env vars so the
-          // deployed site connects without committing them to js/config.js.
-          const supabaseUrl = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
-          const supabaseAnonKey = process.env.SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-          const distConfig = path.resolve(distDir, 'js/config.js');
-          if (supabaseUrl && supabaseAnonKey && fs.existsSync(distConfig)) {
-            const source = fs.readFileSync(distConfig, 'utf8')
-              .replace(/SUPABASE_URL:\s*"[^"]*"/, `SUPABASE_URL: ${JSON.stringify(supabaseUrl)}`)
-              .replace(/SUPABASE_ANON_KEY:\s*"[^"]*"/, `SUPABASE_ANON_KEY: ${JSON.stringify(supabaseAnonKey)}`);
-            fs.writeFileSync(distConfig, source);
-          }
           const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(srcAssets)) {
